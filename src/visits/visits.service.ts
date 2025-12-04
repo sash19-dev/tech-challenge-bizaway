@@ -1,8 +1,8 @@
-import { Injectable } from '@nestjs/common';
-import { CreateVisitDto } from './dto/create-visit.dto';
-import { InjectModel } from '@nestjs/mongoose';
-import { Visit, VisitDocument } from './entities/visit.entity';
-import { Model } from 'mongoose';
+import { Injectable } from "@nestjs/common";
+import { CreateVisitDto } from "./dto/create-visit.dto";
+import { InjectModel } from "@nestjs/mongoose";
+import { Visit, VisitDocument } from "./entities/visit.entity";
+import { Model } from "mongoose";
 
 @Injectable()
 export class VisitsService {

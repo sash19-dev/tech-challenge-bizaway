@@ -1,0 +1,20 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: tech-challenge-app
+  namespace: challenge
+  labels:
+    app: tech-challenge-app
+spec:
+  selector:
+    matchLabels:
+      app: tech-challenge-app
+  endpoints:
+  - port: http
+    path: /metrics
+    interval: 30s
+
+---
+# Note: This requires Prometheus Operator to be installed in the cluster
+# If using standard Prometheus, configure scraping via ServiceMonitor or static config
+

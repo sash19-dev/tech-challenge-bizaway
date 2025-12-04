@@ -48,3 +48,14 @@ Thumbs.db
 *.mov
 *.wmv
 
+# Local Terraform credentials
+infra/terraform/key.json
+
+# Local env files
+.env
+.env.*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+.terraform/

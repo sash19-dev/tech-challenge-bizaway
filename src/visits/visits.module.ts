@@ -1,7 +1,7 @@
-import { Module } from '@nestjs/common';
-import { VisitsService } from './visits.service';
-import { Visit, VisitSchema } from './entities/visit.entity';
-import { MongooseModule } from '@nestjs/mongoose';
+import { Module } from "@nestjs/common";
+import { VisitsService } from "./visits.service";
+import { Visit, VisitSchema } from "./entities/visit.entity";
+import { MongooseModule } from "@nestjs/mongoose";
 
 @Module({
   imports: [
